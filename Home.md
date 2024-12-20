@@ -6,4 +6,4 @@
 
 * [SAP](https://www.finanzen.net/aktien/sap-aktie)
 * [Telekom](https://www.finanzen.net/aktien/deutsche_telekom-aktie)
-* [Meta](https://www.finanzen.net/aktien/meta-aktie)
+* [Meta](https://www.finanzen.net/aktien/meta_platforms-aktie)

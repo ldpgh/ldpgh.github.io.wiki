@@ -7,3 +7,6 @@
 * [SAP](https://www.finanzen.net/aktien/sap-aktie)
 * [Telekom](https://www.finanzen.net/aktien/deutsche_telekom-aktie)
 * [Meta](https://www.finanzen.net/aktien/meta_platforms-aktie)
+<br>
+
+* [Ca_0](https://github.com/ldpgh/ldpgh.github.io/wiki/Home/_edit)

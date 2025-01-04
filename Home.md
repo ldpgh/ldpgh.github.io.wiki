@@ -9,4 +9,4 @@
 * [Meta](https://www.finanzen.net/aktien/meta_platforms-aktie)
 <br>
 
-* [Ca_0](https://github.com/ldpgh/ldpgh.github.io/wiki/Home/_edit)
+* [Ca_0](https://github.com/ldpgh/ldpgh.github.io/wiki/Home)

@@ -5,5 +5,6 @@
 * [SAP 271](https://www.finanzen.net/aktien/sap-aktie)
 * [Telekom 34,13](https://www.finanzen.net/aktien/deutsche_telekom-aktie)
 <br>
-
-* [Ca_0](https://github.com/ldpgh/ldpgh.github.io/wiki/Home)
+* [Top/Flop] (https://www.finanzen.net/index/dax/topflop)
+<br>
+* [CA_025] (https://github.com/ldpgh/ldpgh.github.io/wiki/Home)

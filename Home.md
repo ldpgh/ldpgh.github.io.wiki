@@ -4,7 +4,6 @@
 * [ETF 474](https://www.finanzen.net/etf/invesco-eqqq-nasdaq-100-etf-ie0032077012) - [NDX](https://www.wsj.com/market-data/quotes/index/NDX/)
 * [SAP 271](https://www.finanzen.net/aktien/sap-aktie)
 * [Telekom 34,13](https://www.finanzen.net/aktien/deutsche_telekom-aktie)
-<br>
 * [Top/Flop](https://www.finanzen.net/index/dax/topflop)
 <br>
 * [CA_025](https://github.com/ldpgh/ldpgh.github.io/wiki/Home)
